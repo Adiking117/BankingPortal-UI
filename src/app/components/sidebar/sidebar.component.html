@@ -109,6 +109,16 @@
             >
           </a>
         </li>
+        <li class="mb-5">
+          <a
+            routerLinkActive="active-link"
+            routerLink="/chatbot"
+            class="sidebar-link inline-flex items-center gap-4 w-full text-normal font-semibold text-gray-300 transition-colors duration-150"
+          >
+            <i class="fas fa-robot"></i>
+            <span [ngClass]="{ 'hide-logo': !sidebarVisible }">Chatbot</span>
+          </a>
+        </li>        
       </ul>
     </nav>
   </div>

@@ -2,8 +2,8 @@ import express from "express";
 import cors from "cors";
 import bodyParser from "body-parser";
 import { randomUUID } from "crypto";
-import startWorkflow from "../workflows/graphs/startWorkflow.js";
-import resumeWorkflow from "../workflows/graphs/resumeWorkflow.js";
+import startWorkflow from "../../workflows/fraud/graphs/startWorkflow.js";
+import resumeWorkflow from "../../workflows/fraud/graphs/resumeWorkflow.js";
 
 const app = express();
 app.use(cors({ origin: "http://localhost:4200" }));

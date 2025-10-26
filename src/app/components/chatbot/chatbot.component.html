@@ -1,0 +1,27 @@
+<div class="chatbot-wrapper shadow-lg">
+  <!-- Header -->
+  <div class="chatbot-header">
+    <i class="fas fa-robot mr-2"></i>
+    <span>Banking Assistant</span>
+  </div>
+
+  <!-- Messages -->
+  <div class="chatbot-messages" #messagesContainer>
+    <div *ngFor="let msg of messages" class="message" [ngClass]="msg.sender">
+      <div class="bubble">{{ msg.text }}</div>
+    </div>
+  </div>
+
+  <!-- Input -->
+  <div class="chatbot-input">
+    <input
+      type="text"
+      placeholder="Type your message..."
+      [(ngModel)]="userMessage"
+      (keyup.enter)="sendMessage()"
+    />
+    <button (click)="sendMessage()">
+      <i class="fas fa-paper-plane"></i>
+    </button>
+  </div>
+</div>

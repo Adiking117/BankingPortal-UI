@@ -20,6 +20,7 @@ import { NotfoundpageComponent } from './components/notfoundpage/notfoundpage.co
 import { ProfileComponent } from './components/profile/profile.component';
 import { ResetPasswordComponent } from './components/reset-password/reset-password.component';
 import { FundTransferOtpComponent } from './components/fund-transfer-otp/fund-transfer-otp.component';
+import { ChatbotComponent } from './components/chatbot/chatbot.component';
 
 const routes: Routes = [
   { path: '', component: HomeComponent, pathMatch: 'full' }, // Root route (HomeComponent) without AuthGuard
@@ -36,6 +37,7 @@ const routes: Routes = [
   { path: 'login/otp', component: OtpComponent },
   { path: 'fund-transfer-otp', component: FundTransferOtpComponent },
   { path: 'forget-password', component: ResetPasswordComponent },
+  { path: 'chatbot', component: ChatbotComponent, canActivate: [AuthGuard] },
   { path: '**', component: NotfoundpageComponent }, // Handle 404 - Page Not Found
 ];
 
